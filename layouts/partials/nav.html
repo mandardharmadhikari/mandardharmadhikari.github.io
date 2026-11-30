@@ -38,6 +38,7 @@
                 {{ $active = or $active (and (eq .Name "Home") (eq $current.Section "")) }}
                 {{ $active = or $active (and (eq .Name "Blog") (eq $current.Section "posts")) }}
                 {{ $active = or $active (and (eq .Name "Bookshelf") (eq $current.Section "bookshelf")) }}
+                {{ $active = or $active (and (eq .Name "Notes") (eq $current.Section "notes")) }}
                 {{ $active = or $active (and (eq .Name "Papershelf") (eq $current.Section "papershelf")) }}
                 {{ $active = or $active (and (eq .Name "Tags") (eq $current.Section "tags")) }}
                 {{ $active = or $active (and (eq .Name "About") (eq $current.Section "about")) }}
