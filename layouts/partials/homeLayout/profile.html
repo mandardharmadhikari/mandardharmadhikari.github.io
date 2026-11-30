@@ -5,15 +5,16 @@
 
       <div class="col-sm-12 col-md-8 col-lg-8">
         <h2 class="fw-medium">{{ .Site.Params.profileWelcomeHeading | safeHTML }}</h2>
-        <p class="fw-light">{{ .Site.Params.profileWelcomeSubHeading | safeHTML }}</p>
+        <h3 class="fw-light">{{ .Site.Params.profileWelcomeSubHeading | safeHTML }}</h3>
 
         <p class="fw-light">{{ .Site.Params.profileShortbio | safeHTML }}</p>
+        <p class="fw-light">{{ .Site.Params.profileExtrabio | safeHTML }}</p>
 
-        <p class="fw-light">If you're new here, feel free to explore the website.</p>
-        <p class="fw-light"> Know more about me by clicking the button below.</p>
-
-        <a href="{{ relLangURL "/about/" }}" class="">
-          <button type="button" class="btn btn-dark">About me</button>
+        <p class="fw-light"> Know more about me</p>
+        <a href="https://www.linkedin.com/in/mandar-dharmadhikari/" class="" target="_blank">
+          
+           <button type="button" class="btn btn-dark"><i
+                class="bi bi-linkedin"></i> LinkedIn</button>
         </a>
       </div>
 
@@ -33,7 +34,7 @@
     <div class="row mt-5">
       <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
         <h2 class="fw-medium">Essays</h2>
-        <p class="mt-0">A curated mix of technical essays and daily learnings.</p>
+        <p class="mt-0">Part engineering notebook, part commonplace book, part exploration of the world.</p>
       </div>
     </div>
 
@@ -70,7 +71,7 @@
     <div class="row">
       <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4 mt-4">
         <h2 class="fw-medium">Notes</h2>
-        <p class="mt-0">A personal mix of poetry, reading notes, social media fragments, and curious reflections.</p>
+        <p class="mt-0">Fragments of curiosity — reflections, discoveries, book notes and thoughts along the way.</p>
       </div>
     </div>
 
@@ -79,7 +80,7 @@
       <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
         <div class="row">
           {{ range first 3 (where site.RegularPages "Type" "in" (slice "notes" ) ) }}
-          {{ partial "post_preview_imgless_card" .}}
+          {{ partial "post_preview_card" .}}
           {{ end }}
         </div>
       </div>

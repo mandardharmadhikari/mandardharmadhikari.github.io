@@ -39,9 +39,10 @@ hidePostImage = false
 tagSubtitle = "Various posts collected by tags"
 seriesSubtitle = "Posts collected per series"
 homepageLayout = "profile" #blog
-profileWelcomeHeading = "Hi I'm Mandar Dharmadhikari"
-profileWelcomeSubHeading = "Welcome!"
-profileShortbio = "I am passionate about software engineering and philosophy. Here, you'll find a mix of long essays, quick notes, and personal reflections on what I’ve learned throughout my journey."
+profileWelcomeHeading = "Hi, I am Mandar"
+profileWelcomeSubHeading = "Engineer by profession. Student of many things."
+profileShortbio = "I'm an engineer and architect by profession, endlessly curious about how things work — from the inner workings of distributed systems and databases to the ideas, decisions and people that shape technology."
+profileExtrabio = "This is my digital garden: a place to explore technical rabbit holes, share experiments and notes from papers and RFCs, and connect ideas across engineering, leadership, philosophy and the wider world.I’m particularly interested in the craft of building software, the art of making decisions, and the human side of engineering — often finding inspiration in books, conversations and unexpected places. Away from the screen, you'll usually find me reading, listening to music or experimenting in the kitchen."
 profilePhoto = "img/profile/profile.jpg"
 since = "2026"
 
@@ -97,14 +98,19 @@ pagerSize = 9
     weight = 2
 
 [[menu.main]]
+    name = "Notes"
+    url = "/notes/"
+    weight = 3
+
+[[menu.main]]
     name = "Bookshelf"
     url = "/bookshelf/"
-    weight = 3
+    weight = 4
 
 [[menu.main]]
     name = "Papershelf"
     url = "/papershelf/"
-    weight = 4
+    weight = 5
 
 [[menu.main]]
     name = "Tags"
@@ -115,11 +121,6 @@ pagerSize = 9
     name = "Series"
     url = "/series/"
     weight = 7
-
-[[menu.main]]
-    name = "About"
-    url = "/about/"
-    weight = 5
 
 [taxonomies]
     category = "categories"
