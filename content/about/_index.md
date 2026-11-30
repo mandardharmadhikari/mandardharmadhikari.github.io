@@ -4,17 +4,12 @@ layout : "about"
 title: "About me"
 ---
 
-I am Bino Kochumol Varghese.
+I am Mandar Dharmadhikari.
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+I'm a technology enthusiast and engineer who enjoys exploring how things work under the hood — from distributed systems and software architecture to databases, cloud infrastructure and emerging technologies. This website is my digital garden, where I share technical deep dives, experiments, ideas and lessons from things I'm learning along the way. Beyond technology, I enjoy reading books, particularly those that offer fresh perspectives on leadership, decision-making and human behaviour. I also believe some of the most valuable lessons in engineering come from observing people, teams and the world around us. This is a space for curious exploration, continuous learning and ideas that are worth sharing.
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+## Social Media
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
-
-##### Social Media
-- [Instagram](https://www.instagram.com/binovarghese_)
-- [Twitter](https://twitter.com/binovarghese_)
-- [Linkedin](https://linkedin.com/in/binovarghese-)
+- [Linkedin](https://linkedin.com/in/mandar-dharmadhikari)
  
 
