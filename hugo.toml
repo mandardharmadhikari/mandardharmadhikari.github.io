@@ -43,7 +43,7 @@ profileWelcomeHeading = "Hi, I am Mandar"
 profileWelcomeSubHeading = "Engineer by profession. Student of many things."
 profileShortbio = "I'm an engineer and architect by profession, endlessly curious about how things work — from the inner workings of distributed systems and databases to the ideas, decisions and people that shape technology."
 profileExtrabio = "This is my digital garden: a place to explore technical rabbit holes, share experiments and notes from papers and RFCs, and connect ideas across engineering, leadership, philosophy and the wider world.I’m particularly interested in the craft of building software, the art of making decisions, and the human side of engineering — often finding inspiration in books, conversations and unexpected places. Away from the screen, you'll usually find me reading, listening to music or experimenting in the kitchen."
-profilePhoto = "img/profile/profile.jpg"
+profilePhoto = "img/profile/headshot.jpg"
 since = "2026"
 
 [pagination]
