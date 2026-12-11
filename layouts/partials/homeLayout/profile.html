@@ -24,8 +24,8 @@
       <div class="col-sm-12 col-md-4 col-lg-4">
         {{ $imgPath := .Site.Params.profilePhoto }}
         {{ with resources.Get $imgPath }}
-        <img loading="lazy" src="{{ .RelPermalink }}" alt="Image of Author" class="img-fluid avatar pt-2"
-          style="max-width: 500px;">
+        <img loading="lazy" src="{{ .RelPermalink }}" alt="Image of Author" class="img-fluid avatar"
+          >
         {{ end }}
       </div>
     </div>

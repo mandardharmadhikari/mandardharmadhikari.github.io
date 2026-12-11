@@ -1368,6 +1368,14 @@ ul.share li:hover .fab {
     --bs-btn-hover-bg: Var(--color-primary);
 }
 
+.author-avatar {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: cover;
+}
+
 {{ if .Site.Params.useHLJS }}
   @import "highlight.min.scss";
 {{ else }}
