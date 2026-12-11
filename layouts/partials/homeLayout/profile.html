@@ -24,8 +24,7 @@
       <div class="col-sm-12 col-md-4 col-lg-4">
         {{ $imgPath := .Site.Params.profilePhoto }}
         {{ with resources.Get $imgPath }}
-        <img loading="lazy" src="{{ .RelPermalink }}" alt="Image of Author" class="img-fluid avatar"
-          >
+        <img loading="lazy" src="{{ .RelPermalink }}" alt="Image of Author" class="img-fluid avatar">
         {{ end }}
       </div>
     </div>
@@ -37,7 +36,7 @@
     <div class="row mt-5">
       <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
         <h2 class="fw-medium">Essays</h2>
-        <p class="mt-0">Part engineering notebook, part commonplace book, part exploration of the world.</p>
+        <p class="mt-0">Select long form essays</p>
       </div>
     </div>
 
@@ -49,7 +48,9 @@
         </div>
         {{ end }}
 
-        {{ $pag := .Paginate (where site.RegularPages "Type" "in" site.Params.mainSections ) 9 }}
+        {{ $featuredEssays := where site.RegularPages "Params.featured" true }}
+        {{ $featuredEssays = sort $featuredEssays "Date" "desc" }}
+        {{ $pag := .Paginate $featuredEssays 9 }}
         {{ range $pag.Pages }}
         {{ partial "post_preview_card" . }}
         {{ end }}
@@ -64,6 +65,10 @@
           </nav>
         </div>
       </div>
+      
+      <a href="/posts" class="text-decoration-none">
+        <h5>Read more long form essays<i class="bi bi-arrow-right"></i></h5>
+      </a>
     </div>
 
 </section>
