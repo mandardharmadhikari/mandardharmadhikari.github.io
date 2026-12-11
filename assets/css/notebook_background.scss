@@ -1,0 +1,19 @@
+body {
+  --page-bg: #ffffff;
+  --grid-dot: rgba(30, 30, 30, 0.17);
+  background-color: var(--page-bg) !important;
+  background-image: radial-gradient( var(--grid-dot) 1px, transparent 1px ) !important;
+  background-size: 30px 30px;
+  background-attachment: fixed;
+}
+
+body.dark-blog {
+  --page-bg: #121212;
+  --grid-dot: rgba(255, 255, 255, 0.20);
+}
+
+main,
+#main,
+.container-fluid {
+  background-color: transparent;
+}
