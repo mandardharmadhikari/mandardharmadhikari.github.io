@@ -12,14 +12,12 @@
 
         <p class="fw-light"> Know more about me</p>
         <a href="https://www.linkedin.com/in/mandar-dharmadhikari/" class="" target="_blank">
-          
-           <button type="button" class="btn btn-dark"><i
-                class="bi bi-linkedin"></i> LinkedIn</button>
+
+          <button type="button" class="btn btn-dark"><i class="bi bi-linkedin"></i> LinkedIn</button>
         </a>
         <a href="https://github.com/mandardharmadhikari/" class="" target="_blank">
-          
-           <button type="button" class="btn btn-dark"><i
-                class="bi bi-github"></i> GitHub</button>
+
+          <button type="button" class="btn btn-dark"><i class="bi bi-github"></i> GitHub</button>
         </a>
       </div>
 
@@ -27,14 +25,14 @@
         {{ $imgPath := .Site.Params.profilePhoto }}
         {{ with resources.Get $imgPath }}
         <img loading="lazy" src="{{ .RelPermalink }}" alt="Image of Author" class="img-fluid avatar pt-2"
-          style="max-width: 250px;">
+          style="max-width: 500px;">
         {{ end }}
       </div>
     </div>
   </div>
 </section>
 
-<section class="section-primary-bg">
+<section>
   <div class="container">
     <div class="row mt-5">
       <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
@@ -43,118 +41,29 @@
       </div>
     </div>
 
+    <div class="container" role="main">
+      <div class="row">
+        {{ with .Content }}
+        <div class="well">
+          {{.}}
+        </div>
+        {{ end }}
 
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
-        <div class="row">
-          {{ $pag := .Paginate (where site.RegularPages "Type" "in" (slice "posts" ) ) 3 }}
-          {{ range $pag.Pages }}
-          {{ partial "post_preview_card" . }}
-          {{ end }}
+        {{ $pag := .Paginate (where site.RegularPages "Type" "in" site.Params.mainSections ) 9 }}
+        {{ range $pag.Pages }}
+        {{ partial "post_preview_card" . }}
+        {{ end }}
+      </div>
+
+      <div class="row font-sans">
+        <div class="col-md-12 mt-10">
+          <nav aria-label="Page navigation">
+            <div class="pagination justify-content-end">
+              {{ template "_internal/pagination.html" . }}
+            </div>
+          </nav>
         </div>
       </div>
     </div>
 
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6 mb-4">
-            <a href="{{ relLangURL "/posts/" }}" class="link-underline position-relative d-inline-block">
-              Browse all <i class="bi bi-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
 </section>
-
-{{ range .Site.Sections }}
-{{ if eq .Section "notes" }}
-<section class="notes-section">
-  <div class="container">
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4 mt-4">
-        <h2 class="fw-medium">Notes</h2>
-        <p class="mt-0">Fragments of curiosity — reflections, discoveries, book notes and thoughts along the way.</p>
-      </div>
-    </div>
-
-
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
-        <div class="row">
-          {{ range first 3 (where site.RegularPages "Type" "in" (slice "notes" ) ) }}
-          {{ partial "post_preview_card" .}}
-          {{ end }}
-        </div>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
-        <div class="row">
-          <div class="col-sm-12  col-md-12 col-lg-6 col-xl-6 mb-4">
-            <a href="{{ relLangURL "/notes/" }}" class="link-underline position-relative d-inline-block">Browse all <i
-                class="bi bi-arrow-right"></i> </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-{{ end }}
-{{ end }}
-
-{{ range .Site.Sections }}
-{{ if eq .Section "bookshelf" }}
-<section class="section-primary-bg">
-  <div class="container">
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4 mt-4">
-        <h2 class="fw-medium">Bookshelf</h2>
-        <p class="mt-0">A list of the books I have read over time.</p>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
-        <div class="row">
-          <div class="col-sm-12  col-md-12 col-lg-6 col-xl-6 mb-4">
-            <a href="{{ relLangURL "/bookshelf/" }}" class="link-underline position-relative d-inline-block">Browse all
-              <i class="bi bi-arrow-right"></i> </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-{{ end }}
-
-{{ if eq .Section "papershelf" }}
-<section class="notes-section">
-  <div class="container">
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4 mt-4">
-        <h2 class="fw-medium">Papershelf</h2>
-        <p class="mt-0">A list of the technical papers I have read over time.</p>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
-        <div class="row">
-          <div class="col-sm-12  col-md-12 col-lg-6 col-xl-6 mb-4">
-            <a href="{{ relLangURL "/papershelf/" }}" class="link-underline position-relative d-inline-block">Browse
-              all <i class="bi bi-arrow-right"></i> </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-{{ end }}
-{{ end }}
-
-
-</div>
-</div>
-</div>

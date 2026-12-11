@@ -54,33 +54,9 @@ pagerSize = 9
   website = "https://mandardharmadhikari.in/"
   authorInfo = "A Parent and a Software Engineer."
   authorPostImage = "/img/author-post-img.jpg"
-  #facebook = "username"
-  #instagram = "username"
-  #youtube = "user/username" # or channel/channelname
-  #twitter = "username"
-  linkedin = "mandar-dharmadhikari"
+    linkedin = "mandar-dharmadhikari"
   github = "mandardharmadhikari"
-  #threads = "username"
-  #gitlab = "username"
-  #reddit = "username"
-  #stackoverflow = "users/XXXXXXX/username"
-  #snapchat = "username"
-  #potify = "username"
-  #paypal = "username"
-  #telegram = "username"
-  #mastodon = "url"
-  #slack = "username"
-  #bandcamp = "username"
-  #itchio = "username"
-  #vk = "username"
-  #500px = "username"
-  #kaggle = "username"
-  #weibo = "username"
-  #xing = "username"
-  #bitbucket = "username"
-  #soundcloud = "username"
-  # codepen = "username"
-
+  
 [sitemap]
   changefreq = "monthly"
   priority = 0.5
@@ -88,39 +64,25 @@ pagerSize = 9
 
 
 [[menu.main]]
-    name = "Home"
-    url = "/"
+    name = "Essays"
+    url = "/posts/"
     weight = 1
 
-[[menu.main]]
-    name = "Blog"
-    url = "/posts/"
-    weight = 2
 
 [[menu.main]]
-    name = "Notes"
-    url = "/notes/"
-    weight = 3
-
-[[menu.main]]
-    name = "Bookshelf"
+    name = "Shelf"
     url = "/bookshelf/"
-    weight = 4
-
-[[menu.main]]
-    name = "Papershelf"
-    url = "/papershelf/"
-    weight = 5
+    weight = 2
 
 [[menu.main]]
     name = "Tags"
     url = "/tags/"
-    weight = 6
+    weight = 3
 
 [[menu.main]]
     name = "Series"
     url = "/series/"
-    weight = 7
+    weight = 4
 
 [taxonomies]
     category = "categories"
